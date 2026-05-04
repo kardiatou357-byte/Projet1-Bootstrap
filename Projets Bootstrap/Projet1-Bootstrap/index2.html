@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizons Lointains - Agence de voyage d'exception</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="index2.css">
+    </style>
+</head>
+<body>
+    <!-- Barre de navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Tours Voyages Sénégal</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#travelNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="travelNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tours">Circuits</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section héros avec CTA -->
+    <section id="home" class="hero-travel">
+        <div class="container">
+            <h1>Explorez le monde autrement</h1>
+            <p>Des aventures uniques, des souvenirs inoubliables</p>
+            <button class="btn btn-warning-custom btn-lg">Découvrez nos offres</button>
+        </div>
+    </section>
+
+    <!-- Section Destinations (grille avec images et descriptions) -->
+    <section id="destinations" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-header">Destinations de rêve</h2>
+            <div class="row g-4">
+                <!-- Destination 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow">
+                        <img src="lac-rose.jpg" class="card-img-top" alt="Bali">
+                        <div class="card-body">
+                            <h5 class="card-title">Lac Retba, Sénégalr</h5>
+                            <p class="card-text"></p>
+                            <p class="card-text">nous sommes au Sénégal, aux abords du célèbre « Lac Rose », également connu comme le lac « Retba ». D’une superficie de 3 km², ce lac est surtout connu pour sa couleur rose vif, qui peut parfois sembler rouge en fonction de l’heure de la journée et de la lumière du soleil. Ce que l’on sait moins, c’est qu’il est aussi, extraordinairement salé : la concentration de sel atteint 380 grammes par litre d’eau ! Et c’est ce sel qui est, indirectement, responsable de la couleur de ce lac.</p>
+                            <span class="badge bg-info">À partir de 5000 XAF</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Destination 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow">
+                        <img src="Goorée.jpg" class="card-img-top" alt="L'île de Gorée">
+                        <div class="card-body">
+                            <h5 class="card-title">L'île de Gorée</h5>
+                            <p class="card-text">L'architecture coloniale française colorée de l'île de Gorée, près de Dakar, au Sénégal, est remarquable. On y trouve de nombreux exemples d'architecture coloniale française. Le paysage est particulièrement soigné sur l'île de Gorée, près de Dakar, au Sénégal.</p>
+                            <span class="badge bg-info">À partir de 3000 XAF</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Destination 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow">
+                        <img src="Monument-Image.png" class="card-img-top" alt="Monument de la Renaissance Africaine">
+                        <div class="card-body">
+                            <h5 class="card-title">Monument de la Renaissance Africaine</h5>
+                            <p class="card-text">Inauguré le 4 avril 2010, à l’occasion du cinquantenaire de l’indépendance du Sénégal, le Monument de la Renaissance Africaine est devenu l’un des symboles les plus emblématiques du continent. Ce monument de 52 mètres de cuivre, a été érigé sur l’une des deux collines volcaniques coniques qui surplombent la capitale sénégalaise, les Mamelles, la plus haute portant déjà le phare des Mamelles.</p>
+                            <span class="badge bg-info">À partir de 5000 XAF</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Voyages accordés avec Bootstrap -->
+    <section id="tours" class="py-5">
+        <div class="container">
+            <h2 class="section-header">Circuits organisés</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="accordionTours">
+                        <!-- Item 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                     Circuit « Merveilles Sénégalaises » - 8jours
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionTours">
+                                <div class="accordion-body">
+                                    <strong>Sally Portugal, Parc national du Niokolo-Koba, Saint-Louis (Ndar).</strong> Un voyage complet à travers l'art, la gastronomie et les paysages italiens. Hébergements 3* inclus, petit-déjeuner, visites guidées. <br>
+                                    <a href="#" class="btn btn-sm btn-outline-primary mt-2">Voir les détails →</a>
+                                </div>
+                            </div>
+                        </div>
+                            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionTours">
+                                <div class="accordion-body">
+                                    <strong>Sally, Parc national, Ndar.</strong> Observation des Big Five, hébergements en lodges confortables, vols intérieurs et safaris inclus. Guide francophone.<br>
+                                    <a href="#" class="btn btn-sm btn-outline-primary mt-2">Voir les détails →</a>
+                                </div>
+                              </div>
+                    </div>
+                </div>
+    </section>
+    <!-- Formulaire de contact avec composants Bootstrap -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-header">Nous contacter</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="contactName" class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="contactName" placeholder="Votre nom" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactEmail" class="form-label">Adresse email</label>
+                            <input type="email" class="form-control" id="contactEmail" placeholder="exemple@domaine.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="destinationInterest" class="form-label">Destination d'intérêt</label>
+                            <select class="form-select" id="destinationInterest">
+                                <option selected>Tours, Sénégal</option>
+                                <option>L'ile de Goorée</option>
+                                <option>Lac Rose</option>
+                                <option>Monument de le Renaissance</option>
+                                <option>Sally partogal</option>
+                                <option>Saint-Louis(Ndar)</option>
+                                <option>Parc national</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactMessage" class="form-label">Message / Demande personnalisée</label>
+                            <textarea class="form-control" id="contactMessage" rows="4" placeholder="Précisez vos dates, nombre de personnes, etc."></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg">Envoyer ma demande</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer avec copyright et icônes sociaux -->
+    <footer class="py-4">
+        <div class="container text-center">
+            <p>2026 Tours Voyages - Agence de voyage certifiée - Tous droits réservés</p>
+            <div>
+                <a href="#"><i class="fab fa-facebook-f fa-lg"></i></a>
+                <a href="#"><i class="fab fa-instagram fa-lg"></i></a>
+                <a href="#"><i class="fab fa-twitter fa-lg"></i></a>
+                <a href="#"><i class="fab fa-youtube fa-lg"></i></a>
+                <a href="#"><i class="fab fa-tripadvisor fa-lg"></i></a>
+            </div>
+            <p class="mt-3 small"> <i class="fas fa-phone-alt"></i> 33 800 00 00  | <i class="fas fa-envelope"></i> contact@toursvoyage.sn</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
